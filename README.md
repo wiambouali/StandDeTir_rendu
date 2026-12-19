@@ -2,7 +2,7 @@
 
 **Réalisé par :**
 - Asmae Zouggari
-- ____________________
+- Wiam bouali
 
 Projet 2 du document *Projets Unity* (ENSAM Casablanca, 2026-2027) : une manche de 60 secondes, des cibles qui apparaissent par vagues, un score, une précision et un meilleur score sauvegardé.
 
